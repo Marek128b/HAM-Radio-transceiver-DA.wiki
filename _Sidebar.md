@@ -1,6 +1,6 @@
-# 2Om QRP Transceiver DA
+# 20m QRP Transceiver DA
 
-- [Home](Home.md)
-- [20m BP Filter](20m-BP-Filter.md)
-- [SSB Crystal Filter](SSB-Crystal-Filter.md)
+- [Home](https://github.com/Marek128b/HAM-Radio-transceiver-DA/wiki/Home)
+- [20m BP Filter](https://github.com/Marek128b/HAM-Radio-transceiver-DA/wiki/20m-BP-Filter)
+- [SSB Crystal Filter](https://github.com/Marek128b/HAM-Radio-transceiver-DA/wiki/20m-BP-Filter)
 
