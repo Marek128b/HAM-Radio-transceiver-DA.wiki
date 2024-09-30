@@ -1,1 +1,2 @@
-# SSB Crystal Filter
+The requirement for the SSB Filter is to have a rather narrow Bandwidth of 2,7kHz. <br>
+To get this bandwidth a Crystal Ladder Filter is used. 
