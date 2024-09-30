@@ -19,6 +19,9 @@ Then the Air Coils get Calculated using the [Air Coil Tool](https://coil32.net/o
 ### small 130nH
 ![Image](https://github.com/user-attachments/assets/62c85398-5fc2-4985-b246-d9b713d13d00)
 
+## Build 
+<img src="https://github.com/user-attachments/assets/9ab79ebc-2a8f-4ff2-a031-42d6c9f85661" width=50%>
+
 ## Tested with NanoVNA
 config in NanoVNA Saver v0.6.4:
 S21 graph:
